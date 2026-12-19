@@ -4,7 +4,7 @@
 
 [Open ZapCODE ↗](https://getzapcode.org/)
 
-Describe an app or website in plain language. ZapCODE generates editable full-stack code and shows a live preview. You can refine the result before deploying it to Vercel.
+ZapCODE builds web and mobile apps from natural language, with real code and enterprise security.
 
 ## Try a small build
 
